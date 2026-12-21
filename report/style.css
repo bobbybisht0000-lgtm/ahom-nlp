@@ -1,0 +1,5 @@
+body{font-family:"DejaVu Sans",Arial,sans-serif;font-size:10.5pt;line-height:1.4;margin:0 10px;color:#222}
+h1{font-size:17pt;margin-bottom:0} h2{font-size:13pt;border-bottom:1px solid #ccc;margin-top:16px}
+.subtitle{margin-top:0;color:#555} .author{color:#555}
+table{border-collapse:collapse;font-size:9.5pt;margin:6px 0} td,th{border:1px solid #bbb;padding:3px 7px} th{background:#eef2f8}
+code{font-size:9pt;background:#f4f4f4}

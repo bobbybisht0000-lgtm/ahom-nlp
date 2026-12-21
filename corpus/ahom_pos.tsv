@@ -1,0 +1,1693 @@
+# id = AH001
+# text = maü chü ka-shang o
+# english = What is your name?
+1	maü	PRON
+2	chü	NOUN
+3	ka-shang	DET
+4	o	PART
+
+# id = AH002
+# text = ja ma ki thau a
+# english = How old is this horse?
+1	ja	DET
+2	ma	NOUN
+3	ki	DET
+4	thau	VERB
+5	a	PART
+
+# id = AH003
+# text = ti-nai luk-tam kashmir ki-shai i
+# english = How far is it from here to Kashmir?
+1	ti-nai	ADV
+2	luk-tam	ADP
+3	kashmir	PROPN
+4	ki-shai	DET
+5	i	PART
+
+# id = AH004
+# text = po maü rün ki-cham luk-man ü-koi
+# english = How many sons are there in your father's house?
+1	po	NOUN
+2	maü	PRON
+3	rün	NOUN
+4	ki-cham	DET
+5	luk-man	NOUN
+6	ü-koi	VERB
+
+# id = AH005
+# text = mü-nai kau phrai shai-ni jau-koi
+# english = I have walked a long way today.
+1	mü-nai	ADV
+2	kau	PRON
+3	phrai	VERB
+4	shai-ni	ADJ
+5	jau-koi	VERB
+
+# id = AH006
+# text = luk-man kau au-chau aü mi nang-shaü man
+# english = The son of my uncle is married to his sister.
+1	luk-man	NOUN
+2	kau	PRON
+3	au-chau	NOUN
+4	aü	VERB
+5	mi	NOUN
+6	nang-shaü	NOUN
+7	man	PRON
+
+# id = AH007
+# text = ja an phük ma nang khau rün
+# english = The saddle of the white horse is in the house.
+1	ja	DET
+2	an	NOUN
+3	phük	ADJ
+4	ma	NOUN
+5	nang	VERB
+6	khau	ADP
+7	rün	NOUN
+
+# id = AH008
+# text = iu an bai-shi nü lang man
+# english = Put the saddle upon his back.
+1	iu	DET
+2	an	NOUN
+3	bai-shi	VERB
+4	nü	ADP
+5	lang	NOUN
+6	man	PRON
+
+# id = AH009
+# text = kau po man luk tang khan koi
+# english = I have beaten his son with a cudgel.
+1	kau	PRON
+2	po	VERB
+3	man	PRON
+4	luk	NOUN
+5	tang	ADP
+6	khan	NOUN
+7	koi	PART
+
+# id = AH010
+# text = man pa-ü khau-ling nü doi
+# english = He is grazing cattle on the top of the hill.
+1	man	PRON
+2	pa-ü	VERB
+3	khau-ling	NOUN
+4	nü	ADP
+5	doi	NOUN
+
+# id = AH011
+# text = man nang-ü nü ma-lüng ka-taü a-nan tun
+# english = He is sitting on a horse under that tree.
+1	man	PRON
+2	nang-ü	VERB
+3	nü	ADP
+4	ma-lüng	VERB
+5	ka-taü	ADP
+6	a-nan	DET
+7	tun	NOUN
+
+# id = AH012
+# text = man nang-man khün shung a luk man nang-nüng
+# english = His brother is taller than his sister.
+1	man	PRON
+2	nang-man	NOUN
+3	khün	ADV
+4	shung	ADJ
+5	a	PART
+6	luk	ADP
+7	man	PRON
+8	nang-nüng	NOUN
+
+# id = AH013
+# text = a-nan khan tra shing tak poi phi-khrung-klang ü
+# english = The price of that is two rupees and a half.
+1	a-nan	DET
+2	khan	NOUN
+3	tra	NOUN
+4	shing	NUM
+5	tak	VERB
+6	poi	CCONJ
+7	phi-khrung-klang	NUM
+8	ü	VERB
+
+# id = AH014
+# text = po kau ju khau a-nan rün noi
+# english = My father lives in that small house.
+1	po	NOUN
+2	kau	PRON
+3	ju	VERB
+4	khau	PRON
+5	a-nan	DET
+6	rün	NOUN
+7	noi	ADJ
+
+# id = AH015
+# text = haü man ia tra
+# english = Give this rupee to him.
+1	haü	VERB
+2	man	PRON
+3	ia	DET
+4	tra	NOUN
+
+# id = AH016
+# text = aü khau tra luk-tam man
+# english = Take those rupees from him.
+1	aü	VERB
+2	khau	DET
+3	tra	NOUN
+4	luk-tam	ADP
+5	man	PRON
+
+# id = AH017
+# text = man po-shi cham khat-bai-shi tang shai
+# english = Beat him and bind him with ropes.
+1	man	PRON
+2	po-shi	VERB
+3	cham	CCONJ
+4	khat-bai-shi	VERB
+5	tang	ADP
+6	shai	NOUN
+
+# id = AH018
+# text = tet nam shi luk nam-khrum
+# english = Draw water from the well.
+1	tet	VERB
+2	nam	NOUN
+3	shi	PART
+4	luk	ADP
+5	nam-khrum	NOUN
+
+# id = AH019
+# text = pai ün kau-mai
+# english = Walk before me.
+1	pai	VERB
+2	ün	ADV
+3	kau-mai	PRON
+
+# id = AH020
+# text = lik-kha phraü ma lang maü
+# english = Whose boy comes behind you?
+1	lik-kha	NOUN
+2	phraü	PRON
+3	ma	VERB
+4	lang	NOUN
+5	maü	PRON
+
+# id = AH021
+# text = luk phraü maü khan-shü a-nan aü
+# english = From whom did you buy that?
+1	luk	ADP
+2	phraü	PRON
+3	maü	PRON
+4	khan-shü	VERB
+5	a-nan	DET
+6	aü	VERB
+
+# id = AH022
+# text = luk kat-kem ling ban cham
+# english = From a shopkeeper of the village.
+1	luk	ADP
+2	kat-kem	NOUN
+3	ling	NUM
+4	ban	NOUN
+5	cham	CCONJ
+
+# id = AH023
+# text = kun phü-lüng luk-man shang-kun dai-man-jau
+# english = A certain man had two sons.
+1	kun	NOUN
+2	phü-lüng	CLF
+3	luk-man	NOUN
+4	shang-kun	NUM
+5	dai-man-jau	VERB
+
+# id = AH024
+# text = poi luk ngi lat kham po-man po ai dai khrang ling jan-shi haü-aü-dai pan maü klang shang pi nang
+# english = And the younger son said to his father: father, divide the goods between the two brothers and give me my share.
+1	poi	CCONJ
+2	luk	NOUN
+3	ngi	ADJ
+4	lat	VERB
+5	kham	NOUN
+6	po-man	NOUN
+7	po	NOUN
+8	ai	PART
+9	dai	VERB
+10	khrang	NOUN
+11	ling	NOUN
+12	jan-shi	VERB
+13	haü-aü-dai	VERB
+14	pan	VERB
+15	maü	PRON
+16	klang	ADP
+17	shang	NUM
+18	pi	NOUN
+19	nang	NOUN
+
+# id = AH025
+# text = poi po-man pan-kan tang-lai khrang ling klang shang pi nang jau
+# english = And the father divided all the goods between the two brothers.
+1	poi	CCONJ
+2	po-man	NOUN
+3	pan-kan	VERB
+4	tang-lai	DET
+5	khrang	NOUN
+6	ling	NOUN
+7	klang	ADP
+8	shang	NUM
+9	pi	NOUN
+10	nang	NOUN
+11	jau	PART
+
+# id = AH026
+# text = poi ka-lang bau ban nai nam-ni luk ngi tang khrang ling aü-dai pai-ka pün müng jau khau-ü-koi
+# english = Not many days later the younger son took all the goods and went into a far country.
+1	poi	CCONJ
+2	ka-lang	ADV
+3	bau	PART
+4	ban	NOUN
+5	nai	ADV
+6	nam-ni	ADJ
+7	luk	NOUN
+8	ngi	ADJ
+9	tang	DET
+10	khrang	NOUN
+11	ling	NOUN
+12	aü-dai	VERB
+13	pai-ka	VERB
+14	pün	NOUN
+15	müng	NOUN
+16	jau	PART
+17	khau-ü-koi	VERB
+
+# id = AH027
+# text = man-ko luk lau aü-kin cham kun-mi bang doi-kan pa-kan tang khrang ling rai-dai jau
+# english = There he drank liquor, kept company with harlots and lost all his goods.
+1	man-ko	PRON
+2	luk	NOUN
+3	lau	NOUN
+4	aü-kin	VERB
+5	cham	CCONJ
+6	kun-mi	NOUN
+7	bang	NOUN
+8	doi-kan	ADP
+9	pa-kan	VERB
+10	tang	DET
+11	khrang	NOUN
+12	ling	NOUN
+13	rai-dai	VERB
+14	jau	PART
+
+# id = AH028
+# text = phraü-nai man-ko tang khrang ling tak-lu tak-pang kin-jau-o
+# english = When he had spent all his goods,
+1	phraü-nai	SCONJ
+2	man-ko	PRON
+3	tang	DET
+4	khrang	NOUN
+5	ling	NOUN
+6	tak-lu	VERB
+7	tak-pang	VERB
+8	kin-jau-o	VERB
+
+# id = AH029
+# text = tet cham haü müng-ban tak-ip-tak-ak-jau
+# english = a famine arose in that country.
+1	tet	VERB
+2	cham	CCONJ
+3	haü	VERB
+4	müng-ban	NOUN
+5	tak-ip-tak-ak-jau	VERB
+
+# id = AH030
+# text = man-ko phu phan jau
+# english = He fell into want.
+1	man-ko	PRON
+2	phu	VERB
+3	phan	NOUN
+4	jau	PART
+
+# id = AH031
+# text = poi lun-lang man-ko pai-ka cham chüm-doi kun phü-lüng haü müng-mai
+# english = Then he went and joined a man of that country.
+1	poi	CCONJ
+2	lun-lang	ADV
+3	man-ko	PRON
+4	pai-ka	VERB
+5	cham	CCONJ
+6	chüm-doi	VERB
+7	kun	NOUN
+8	phü-lüng	CLF
+9	haü	VERB
+10	müng-mai	ADP
+
+# id = AH032
+# text = haü kun phü phan-kham haü man mu lik phraü na-kip khau haü-oi-kin-klin
+# english = That man sent him into his fields to feed pigs.
+1	haü	VERB
+2	kun	NOUN
+3	phü	ADJ
+4	phan-kham	NOUN
+5	haü	VERB
+6	man	PRON
+7	mu	NOUN
+8	lik	VERB
+9	phraü	DET
+10	na-kip	NOUN
+11	khau	PRON
+12	haü-oi-kin-klin	VERB
+
+# id = AH033
+# text = man chang ün-chaü-plang shang-ba man-ko thüm-tang kip-khau pan-ki mu haü-kin-klin
+# english = He would gladly have filled his belly with the husks that the pigs ate.
+1	man	PRON
+2	chang	PART
+3	ün-chaü-plang	ADJ
+4	shang-ba	SCONJ
+5	man-ko	PRON
+6	thüm-tang	VERB
+7	kip-khau	NOUN
+8	pan-ki	DET
+9	mu	NOUN
+10	haü-kin-klin	VERB
+
+# id = AH034
+# text = phraü bau jang-haü-dai
+# english = And no one gave him anything.
+1	phraü	PRON
+2	bau	PART
+3	jang-haü-dai	VERB
+
+# id = AH035
+# text = poi phraü-nai man-ko dip-di-jau man ba kau po-man rün kha-lik kha-nüng phraü kun-phring dai khau kin klin cham hup-bai cham
+# english = When he came to himself he said: how many servants in my father's house have food to eat and to spare.
+1	poi	CCONJ
+2	phraü-nai	SCONJ
+3	man-ko	PRON
+4	dip-di-jau	VERB
+5	man	PRON
+6	ba	VERB
+7	kau	PRON
+8	po-man	NOUN
+9	rün	NOUN
+10	kha-lik	NOUN
+11	kha-nüng	NOUN
+12	phraü	DET
+13	kun-phring	NOUN
+14	dai	VERB
+15	khau	NOUN
+16	kin	VERB
+17	klin	VERB
+18	cham	CCONJ
+19	hup-bai	VERB
+20	cham	CCONJ
+
+# id = AH036
+# text = poi kau-ko tai-shi dit klang tang
+# english = And I am dying of hunger.
+1	poi	CCONJ
+2	kau-ko	PRON
+3	tai-shi	VERB
+4	dit	VERB
+5	klang	ADP
+6	tang	NOUN
+
+# id = AH037
+# text = ti ka-nai kau-ko khün cham ti po kau pai-ka-na
+# english = Now I will arise and go to my father.
+1	ti	ADP
+2	ka-nai	ADV
+3	kau-ko	PRON
+4	khün	VERB
+5	cham	CCONJ
+6	ti	ADP
+7	po	NOUN
+8	kau	PRON
+9	pai-ka-na	VERB
+
+# id = AH038
+# text = kau lat-kham lau man cham po ai kau-ko phit pha nü ro cham maü an-na cham
+# english = I will say to him: father, I have sinned against heaven and before you.
+1	kau	PRON
+2	lat-kham	VERB
+3	lau	VERB
+4	man	PRON
+5	cham	CCONJ
+6	po	NOUN
+7	ai	PART
+8	kau-ko	PRON
+9	phit	VERB
+10	pha	NOUN
+11	nü	ADP
+12	ro	VERB
+13	cham	CCONJ
+14	maü	PRON
+15	an-na	NOUN
+16	cham	CCONJ
+
+# id = AH039
+# text = poi kau-ko bau-mi jak ba luk-man maü
+# english = I am no longer worthy to be called your son.
+1	poi	CCONJ
+2	kau-ko	PRON
+3	bau-mi	PART
+4	jak	VERB
+5	ba	VERB
+6	luk-man	NOUN
+7	maü	PRON
+
+# id = AH040
+# text = maü-ko kau aü-rap-dai-nang cham maü kha-lik bai cham doi
+# english = Take me on as one of your servants.
+1	maü-ko	PRON
+2	kau	PRON
+3	aü-rap-dai-nang	VERB
+4	cham	CCONJ
+5	maü	PRON
+6	kha-lik	NOUN
+7	bai	VERB
+8	cham	CCONJ
+9	doi	ADP
+
+# id = AH041
+# text = poi man-ko khün cham pai-ka-ma ti po-man jau
+# english = And he arose and came to his father.
+1	poi	CCONJ
+2	man-ko	PRON
+3	khün	VERB
+4	cham	CCONJ
+5	pai-ka-ma	VERB
+6	ti	ADP
+7	po-man	NOUN
+8	jau	PART
+
+# id = AH042
+# text = tü-ba phraü-nai man-ko ü tang ni jau man po-man man han-jau cham
+# english = But while he was still far down the road, his father saw him.
+1	tü-ba	SCONJ
+2	phraü-nai	SCONJ
+3	man-ko	PRON
+4	ü	NOUN
+5	tang	NOUN
+6	ni	ADJ
+7	jau	PART
+8	man	PRON
+9	po-man	NOUN
+10	man	PRON
+11	han-jau	VERB
+12	cham	CCONJ
+
+# id = AH043
+# text = rak-kan chüm khan pai mü kat kho chum-kan-jau
+# english = He felt compassion, ran quickly, embraced his neck and kissed him.
+1	rak-kan	VERB
+2	chüm	VERB
+3	khan	ADV
+4	pai	VERB
+5	mü	NOUN
+6	kat	VERB
+7	kho	VERB
+8	chum-kan-jau	VERB
+
+# id = AH044
+# text = poi luk-man-ko man ba po ai kau-ko phit pha nü ro cham maü an-na
+# english = And the son said to him: father, I have sinned against heaven and before you.
+1	poi	CCONJ
+2	luk-man-ko	PRON
+3	man	PRON
+4	ba	VERB
+5	po	NOUN
+6	ai	PART
+7	kau-ko	PRON
+8	phit	VERB
+9	pha	NOUN
+10	nü	ADP
+11	ro	VERB
+12	cham	CCONJ
+13	maü	PRON
+14	an-na	NOUN
+
+# id = AH045
+# text = poi-an kau-ko jak bau-mi ba maü luk-man
+# english = And I am no longer worthy to be called your son.
+1	poi-an	CCONJ
+2	kau-ko	PRON
+3	jak	VERB
+4	bau-mi	PART
+5	ba	VERB
+6	maü	PRON
+7	luk-man	NOUN
+
+# id = AH046
+# text = poi po-man khau-kham-kula phan-kham haü aü ma pha kin-ba-di nung-tang pha khring bai man cham
+# english = But the father ordered the servants: bring the best robe and put it on his body.
+1	poi	CCONJ
+2	po-man	NOUN
+3	khau-kham-kula	NOUN
+4	phan-kham	NOUN
+5	haü	VERB
+6	aü	VERB
+7	ma	VERB
+8	pha	NOUN
+9	kin-ba-di	ADJ
+10	nung-tang	VERB
+11	pha	NOUN
+12	khring	NOUN
+13	bai	VERB
+14	man	PRON
+15	cham	CCONJ
+
+# id = AH047
+# text = poi nung-tang niu chi-rap-chap-khap-bai poi nung-tang khüp tin khau
+# english = Put a ring on his finger and shoes on his feet.
+1	poi	CCONJ
+2	nung-tang	VERB
+3	niu	NOUN
+4	chi-rap-chap-khap-bai	NOUN
+5	poi	CCONJ
+6	nung-tang	VERB
+7	khüp	NOUN
+8	tin	NOUN
+9	khau	ADP
+
+# id = AH048
+# text = poi ma rau kin klin cham hit-mün hit-khün
+# english = And come, let us eat and drink and make merry.
+1	poi	CCONJ
+2	ma	VERB
+3	rau	NOUN
+4	kin	VERB
+5	klin	VERB
+6	cham	CCONJ
+7	hit-mün	VERB
+8	hit-khün	VERB
+
+# id = AH049
+# text = chut-chang-nai it luk-man tai-shi-jau ba-an poi dip-di-koi
+# english = For this son of mine was dead and is alive again.
+1	chut-chang-nai	SCONJ
+2	it	DET
+3	luk-man	NOUN
+4	tai-shi-jau	VERB
+5	ba-an	CCONJ
+6	poi	CCONJ
+7	dip-di-koi	VERB
+
+# id = AH050
+# text = man cham rai-dai chang-nai dai cham
+# english = He was lost and now is found.
+1	man	PRON
+2	cham	CCONJ
+3	rai-dai	VERB
+4	chang-nai	ADV
+5	dai	VERB
+6	cham	CCONJ
+
+# id = AH051
+# text = ba-an khau tang-lai hit-mün hit-khün-jau-o
+# english = And they all began to make merry.
+1	ba-an	CCONJ
+2	khau	PRON
+3	tang-lai	DET
+4	hit-mün	VERB
+5	hit-khün-jau-o	VERB
+
+# id = AH052
+# text = ti-nai phi-ai luk-man na-din shaü ü-koi
+# english = Now the elder son was in the field.
+1	ti-nai	ADV
+2	phi-ai	NOUN
+3	luk-man	NOUN
+4	na-din	NOUN
+5	shaü	NOUN
+6	ü-koi	VERB
+
+# id = AH053
+# text = ba-an man-ko pak ma ma-thüng phang rün man-ko hung ngin hit-mün hit-khün ka cham
+# english = As he came back and drew near the house, he heard the sound of merry-making and dancing.
+1	ba-an	CCONJ
+2	man-ko	PRON
+3	pak	NOUN
+4	ma	VERB
+5	ma-thüng	VERB
+6	phang	ADP
+7	rün	NOUN
+8	man-ko	PRON
+9	hung	NOUN
+10	ngin	VERB
+11	hit-mün	VERB
+12	hit-khün	VERB
+13	ka	VERB
+14	cham	CCONJ
+
+# id = AH054
+# text = poi-an man-ko rik phü-lüng kha-lik-bau tham-kham-ro ka-shang khau-mün bak kham-o
+# english = And he called one of the servants and asked what the merry-making meant.
+1	poi-an	CCONJ
+2	man-ko	PRON
+3	rik	VERB
+4	phü-lüng	CLF
+5	kha-lik-bau	NOUN
+6	tham-kham-ro	VERB
+7	ka-shang	DET
+8	khau-mün	NOUN
+9	bak	VERB
+10	kham-o	PART
+
+# id = AH055
+# text = ba-an man-ko ba-man-jau maü nang-man ma-ü-koi
+# english = And he said to him: your brother has come.
+1	ba-an	CCONJ
+2	man-ko	PRON
+3	ba-man-jau	VERB
+4	maü	PRON
+5	nang-man	NOUN
+6	ma-ü-koi	VERB
+
+# id = AH056
+# text = maü po-man haü phak-lüng khau jau chü-chang-nai man-ko man dai khün-di-koi
+# english = Your father has given them a feast, because he has got him back safe and well.
+1	maü	PRON
+2	po-man	NOUN
+3	haü	VERB
+4	phak-lüng	NOUN
+5	khau	PRON
+6	jau	PART
+7	chü-chang-nai	SCONJ
+8	man-ko	PRON
+9	man	PRON
+10	dai	VERB
+11	khün-di-koi	VERB
+
+# id = AH057
+# text = ba-an man-ko thün chaü dit man-ko rün bau ma-khau
+# english = But he was very angry and would not go into the house.
+1	ba-an	CCONJ
+2	man-ko	PRON
+3	thün	ADJ
+4	chaü	NOUN
+5	dit	VERB
+6	man-ko	PRON
+7	rün	NOUN
+8	bau	PART
+9	ma-khau	VERB
+
+# id = AH058
+# text = chü-chang-nai po-man-ko rün ak ma luk-pi-ai rang rik-ma khau rün ju
+# english = So his father came out of the house and called the eldest son: come inside.
+1	chü-chang-nai	SCONJ
+2	po-man-ko	PRON
+3	rün	NOUN
+4	ak	VERB
+5	ma	VERB
+6	luk-pi-ai	NOUN
+7	rang	VERB
+8	rik-ma	VERB
+9	khau	VERB
+10	rün	NOUN
+11	ju	VERB
+
+# id = AH059
+# text = ba-an man-ko lat-kham lau po-man phan jak
+# english = And he answered his father in great sorrow.
+1	ba-an	CCONJ
+2	man-ko	PRON
+3	lat-kham	VERB
+4	lau	VERB
+5	po-man	NOUN
+6	phan	NOUN
+7	jak	VERB
+
+# id = AH060
+# text = ka-shang pi mü mün nai kau-ko maü hit-boi-o
+# english = For how many years have I served you.
+1	ka-shang	DET
+2	pi	NOUN
+3	mü	NOUN
+4	mün	NOUN
+5	nai	ADV
+6	kau-ko	PRON
+7	maü	PRON
+8	hit-boi-o	VERB
+
+# id = AH061
+# text = phan maü kau-ko kham-ma-lau bau lu-koi
+# english = I never disobeyed your order.
+1	phan	NOUN
+2	maü	PRON
+3	kau-ko	PRON
+4	kham-ma-lau	VERB
+5	bau	PART
+6	lu-koi	VERB
+
+# id = AH062
+# text = to-lak maü-ko kau ma-lau-kin bau haü an pe-nga-lüng pü-nang-nai kau-ko pin hit-mün hit-khün doi cham kau kun-rik-tai
+# english = Yet you never gave me a young goat so that I could make merry with my friends.
+1	to-lak	ADV
+2	maü-ko	PRON
+3	kau	PRON
+4	ma-lau-kin	VERB
+5	bau	PART
+6	haü	VERB
+7	an	ADJ
+8	pe-nga-lüng	NOUN
+9	pü-nang-nai	SCONJ
+10	kau-ko	PRON
+11	pin	VERB
+12	hit-mün	VERB
+13	hit-khün	VERB
+14	doi	ADP
+15	cham	CCONJ
+16	kau	PRON
+17	kun-rik-tai	NOUN
+
+# id = AH063
+# text = tü-ba khan-ma-cham it luk maü ma-thüng-cham pan-ku luk-ko rai-dai maü tang-lai kham khrang ling kin klin doi bang-shaü maü-ko man haü-dai phak-lüng jau-o
+# english = But as soon as this son of yours came, who wasted all your gold and goods with harlots, you gave him a feast.
+1	tü-ba	SCONJ
+2	khan-ma-cham	SCONJ
+3	it	DET
+4	luk	NOUN
+5	maü	PRON
+6	ma-thüng-cham	VERB
+7	pan-ku	PRON
+8	luk-ko	PRON
+9	rai-dai	VERB
+10	maü	PRON
+11	tang-lai	DET
+12	kham	NOUN
+13	khrang	NOUN
+14	ling	NOUN
+15	kin	VERB
+16	klin	VERB
+17	doi	ADP
+18	bang-shaü	NOUN
+19	maü-ko	PRON
+20	man	PRON
+21	haü-dai	VERB
+22	phak-lüng	NOUN
+23	jau-o	VERB
+
+# id = AH064
+# text = ba-an man-ko man ba-jau luk ai maü-ko kau doi kü-mü-kü-ban ja-koi
+# english = And he said to him: son, you are with me every day.
+1	ba-an	CCONJ
+2	man-ko	PRON
+3	man	PRON
+4	ba-jau	VERB
+5	luk	NOUN
+6	ai	PART
+7	maü-ko	PRON
+8	kau	PRON
+9	doi	ADP
+10	kü-mü-kü-ban	ADV
+11	ja-koi	VERB
+
+# id = AH065
+# text = poi-an kau tang-lai khrang ling khau maü-ko dai cham koi
+# english = And all my goods are yours too.
+1	poi-an	CCONJ
+2	kau	PRON
+3	tang-lai	DET
+4	khrang	NOUN
+5	ling	NOUN
+6	khau	PRON
+7	maü-ko	PRON
+8	dai	VERB
+9	cham	CCONJ
+10	koi	PART
+
+# id = AH066
+# text = man han-dai di jau pü-nang-nai rau-ko hit-mün hit-khün ü chaü koi
+# english = It was right that we should make merry and be glad.
+1	man	PRON
+2	han-dai	VERB
+3	di	ADJ
+4	jau	PART
+5	pü-nang-nai	SCONJ
+6	rau-ko	PRON
+7	hit-mün	VERB
+8	hit-khün	VERB
+9	ü	VERB
+10	chaü	NOUN
+11	koi	PART
+
+# id = AH067
+# text = chü-chang-nai it nang maü tai-jau poi dip-di-koi ba-an rai-dai-jau poi-an nai dai-jau
+# english = For this brother of yours was dead and is alive again; he was lost and is now found.
+1	chü-chang-nai	SCONJ
+2	it	DET
+3	nang	NOUN
+4	maü	PRON
+5	tai-jau	VERB
+6	poi	CCONJ
+7	dip-di-koi	VERB
+8	ba-an	CCONJ
+9	rai-dai-jau	VERB
+10	poi-an	CCONJ
+11	nai	ADV
+12	dai-jau	VERB
+
+# id = AH068
+# text = ia sho-kham nam ü-koi
+# english = This complaint is false.
+1	ia	DET
+2	sho-kham	NOUN
+3	nam	NOUN
+4	ü-koi	VERB
+
+# id = AH069
+# text = kau bau pai-ka lak phraü khrang ling-mai man rün
+# english = I did not go to steal anything at his house.
+1	kau	PRON
+2	bau	PART
+3	pai-ka	VERB
+4	lak	VERB
+5	phraü	DET
+6	khrang	NOUN
+7	ling-mai	ADP
+8	man	PRON
+9	rün	NOUN
+
+# id = AH070
+# text = sho-kham khau lau ü
+# english = These are the facts.
+1	sho-kham	NOUN
+2	khau	DET
+3	lau	NOUN
+4	ü	VERB
+
+# id = AH071
+# text = kau rai-dai kau hu-me pan-ku kau khan-jau luk-tam dhoniram ün pi-lüng jau
+# english = I lost my cow, which I had bought from Dhaniram a year ago.
+1	kau	PRON
+2	rai-dai	VERB
+3	kau	PRON
+4	hu-me	NOUN
+5	pan-ku	PRON
+6	kau	PRON
+7	khan-jau	VERB
+8	luk-tam	ADP
+9	dhoniram	PROPN
+10	ün	ADV
+11	pi-lüng	NUM
+12	jau	PART
+
+# id = AH072
+# text = hu cham shi-ko kau-mai khün bai cham shaü-heng-jau-o phrai man kau chau rün kü-mü kü-ban
+# english = The cow, though carefully watched by me, used to go to her former owner's house every day.
+1	hu	NOUN
+2	cham	CCONJ
+3	shi-ko	ADV
+4	kau-mai	PRON
+5	khün	ADV
+6	bai	VERB
+7	cham	CCONJ
+8	shaü-heng-jau-o	VERB
+9	phrai	VERB
+10	man	PRON
+11	kau	PRON
+12	chau	NOUN
+13	rün	NOUN
+14	kü-mü	ADV
+15	kü-ban	ADV
+
+# id = AH073
+# text = kau cham dai-jau pai aü-ma hu-me kü-mü nam
+# english = I had to go and fetch the cow many times.
+1	kau	PRON
+2	cham	CCONJ
+3	dai-jau	VERB
+4	pai	VERB
+5	aü-ma	VERB
+6	hu-me	NOUN
+7	kü-mü	ADV
+8	nam	NOUN
+
+# id = AH074
+# text = ba-ban dhoniram kau-ko pai-ka ti man rün han cham shang-ba kau hu-me tet chang pai-ka-jau
+# english = On the day Dhaniram speaks of, I went to his house to see whether my cow had gone there.
+1	ba-ban	NOUN
+2	dhoniram	PROPN
+3	kau-ko	PRON
+4	pai-ka	VERB
+5	ti	ADP
+6	man	PRON
+7	rün	NOUN
+8	han	VERB
+9	cham	CCONJ
+10	shang-ba	SCONJ
+11	kau	PRON
+12	hu-me	NOUN
+13	tet	VERB
+14	chang	PART
+15	pai-ka-jau	VERB
+
+# id = AH075
+# text = a-nan bai-lang ban-tuk pin-jau
+# english = That was after sunset.
+1	a-nan	DET
+2	bai-lang	ADP
+3	ban-tuk	NOUN
+4	pin-jau	VERB
+
+# id = AH076
+# text = kau phrai-ka khau shun man na-kan-mü han-di shang kau hu-me tet cham phrai-jau-shi
+# english = I went into his compound as usual to see whether my cow was straying there.
+1	kau	PRON
+2	phrai-ka	VERB
+3	khau	ADP
+4	shun	NOUN
+5	man	PRON
+6	na-kan-mü	NOUN
+7	han-di	VERB
+8	shang	SCONJ
+9	kau	PRON
+10	hu-me	NOUN
+11	tet	VERB
+12	cham	CCONJ
+13	phrai-jau-shi	VERB
+
+# id = AH077
+# text = chiu pin-koi mü-nai man shaü nang-nüng chü maloti nang-lüng ship-pet pi ma khau shun ka-jau tang nam-tang-lüng khau mü
+# english = Just then his sister Malati, a girl of eighteen, came into the compound with a water-pot in her hand.
+1	chiu	ADV
+2	pin-koi	VERB
+3	mü-nai	ADV
+4	man	PRON
+5	shaü	NOUN
+6	nang-nüng	NOUN
+7	chü	NOUN
+8	maloti	PROPN
+9	nang-lüng	CLF
+10	ship-pet	NUM
+11	pi	NOUN
+12	ma	VERB
+13	khau	ADP
+14	shun	NOUN
+15	ka-jau	VERB
+16	tang	ADP
+17	nam-tang-lüng	NOUN
+18	khau	ADP
+19	mü	NOUN
+
+# id = AH078
+# text = tam-nai cham kham tuk-ka
+# english = By then evening had fallen.
+1	tam-nai	ADV
+2	cham	CCONJ
+3	kham	NOUN
+4	tuk-ka	VERB
+
+# id = AH079
+# text = maloti han-jau kau pai-nai-shi man kan-pa shi-ko kau ma han man jau
+# english = Malati saw me going towards her, though I had not seen her.
+1	maloti	PROPN
+2	han-jau	VERB
+3	kau	PRON
+4	pai-nai-shi	VERB
+5	man	PRON
+6	kan-pa	ADP
+7	shi-ko	ADV
+8	kau	PRON
+9	ma	PART
+10	han	VERB
+11	man	PRON
+12	jau	PART
+
+# id = AH080
+# text = man shaü kü-kan-ta cham rang-hai-ka shang-ba man ba-ka kau ü phi-lüng koi
+# english = The girl was frightened and screamed as if I were a ghost.
+1	man	PRON
+2	shaü	NOUN
+3	kü-kan-ta	VERB
+4	cham	CCONJ
+5	rang-hai-ka	VERB
+6	shang-ba	SCONJ
+7	man	PRON
+8	ba-ka	VERB
+9	kau	PRON
+10	ü	VERB
+11	phi-lüng	CLF
+12	koi	PART
+
+# id = AH081
+# text = khau dhoniram tang kun ak ma cham kau khat-jau
+# english = Dhaniram and all the people came out and seized me.
+1	khau	PRON
+2	dhoniram	PROPN
+3	tang	DET
+4	kun	NOUN
+5	ak	VERB
+6	ma	VERB
+7	cham	CCONJ
+8	kau	PRON
+9	khat-jau	VERB
+
+# id = AH082
+# text = khau ba-ka kau tet chang ma-jau han nang shaü
+# english = They said I had come there to see the girl.
+1	khau	PRON
+2	ba-ka	VERB
+3	kau	PRON
+4	tet	VERB
+5	chang	PART
+6	ma-jau	VERB
+7	han	VERB
+8	nang	NOUN
+9	shaü	NOUN
+
+# id = AH083
+# text = a-nan lat-kham dhoniram lau-ka pulish
+# english = That is the story Dhaniram told the police.
+1	a-nan	DET
+2	lat-kham	VERB
+3	dhoniram	PROPN
+4	lau-ka	VERB
+5	pulish	NOUN
+
+# id = AH084
+# text = tü-ba man nang shaü ai lap chang man ba khau kachari kau pai-ka lak mak-mo-mang man
+# english = But to hide his sister's shame he says in court that I went to steal his mangoes.
+1	tü-ba	SCONJ
+2	man	PRON
+3	nang	NOUN
+4	shaü	NOUN
+5	ai	NOUN
+6	lap	VERB
+7	chang	PART
+8	man	PRON
+9	ba	VERB
+10	khau	ADP
+11	kachari	NOUN
+12	kau	PRON
+13	pai-ka	VERB
+14	lak	VERB
+15	mak-mo-mang	NOUN
+16	man	PRON
+
+# id = AH085
+# text = cham maloti kau han-jau ün tun nü
+# english = And that Malati first saw me up the tree.
+1	cham	CCONJ
+2	maloti	PROPN
+3	kau	PRON
+4	han-jau	VERB
+5	ün	ADV
+6	tun	NOUN
+7	nü	ADP
+
+# id = AH086
+# text = pin-nang shü-mü ran-ko taü pha pai mi din
+# english = Thus it was in the beginning time; below the sky there was no earth.
+1	pin-nang	PART
+2	shü-mü	NOUN
+3	ran-ko	VERB
+4	taü	ADP
+5	pha	NOUN
+6	pai	PART
+7	mi	PART
+8	din	NOUN
+
+# id = AH087
+# text = pai mi lüp-din müng shü taü
+# english = There was no island-land or country below.
+1	pai	PART
+2	mi	PART
+3	lüp-din	NOUN
+4	müng	NOUN
+5	shü	ADJ
+6	taü	NOUN
+
+# id = AH088
+# text = lai-chan kup-kup mai tüm müng te-jau
+# english = Trees filled the country in many layers.
+1	lai-chan	NOUN
+2	kup-kup	NOUN
+3	mai	NOUN
+4	tüm	VERB
+5	müng	NOUN
+6	te-jau	VERB
+
+# id = AH089
+# text = tang-ka khrung pha phraü pai mi nang hit chau
+# english = All was frost; over the sky no lord sat.
+1	tang-ka	DET
+2	khrung	NOUN
+3	pha	NOUN
+4	phraü	PRON
+5	pai	PART
+6	mi	PART
+7	nang	VERB
+8	hit	VERB
+9	chau	NOUN
+
+# id = AH090
+# text = khak-khai thün jin-kun
+# english = Everywhere the jungle was still and quiet.
+1	khak-khai	NOUN
+2	thün	ADJ
+3	jin-kun	NOUN
+
+# id = AH091
+# text = kang-to ai mui dai-oi-ia te-jau
+# english = The forests fed on gathered vapour and frost.
+1	kang-to	NOUN
+2	ai	NOUN
+3	mui	NOUN
+4	dai-oi-ia	VERB
+5	te-jau	VERB
+
+# id = AH092
+# text = kham-to jaü kau lak pin pha
+# english = By his word alone, like a spider's thread, he became God.
+1	kham-to	ADV
+2	jaü	NOUN
+3	kau	NOUN
+4	lak	VERB
+5	pin	VERB
+6	pha	NOUN
+
+# id = AH093
+# text = na ring ba-chu-müng ti pün te-jau
+# english = In the world was a country a thousand fathoms thick.
+1	na	ADJ
+2	ring	NUM
+3	ba-chu-müng	NOUN
+4	ti	NOUN
+5	pün	NOUN
+6	te-jau	VERB
+
+# id = AH094
+# text = tün-lün ju mi poi ji ban
+# english = After that he rested for a time and again for days.
+1	tün-lün	ADV
+2	ju	VERB
+3	mi	NOUN
+4	poi	CCONJ
+5	ji	VERB
+6	ban	NOUN
+
+# id = AH095
+# text = pha-ko tak-ba ro mi khrai
+# english = God knew and considered, and said: let Brahma be.
+1	pha-ko	PRON
+2	tak-ba	VERB
+3	ro	VERB
+4	mi	VERB
+5	khrai	NOUN
+
+# id = AH096
+# text = bau ro phri-dau phan man haü pin-dai
+# english = I know not what deity gave him the order.
+1	bau	PART
+2	ro	VERB
+3	phri-dau	NOUN
+4	phan	NOUN
+5	man	PRON
+6	haü	VERB
+7	pin-dai	VERB
+
+# id = AH097
+# text = khen klang rau nang phrüng
+# english = He remained in the middle of the air like a honeycomb.
+1	khen	VERB
+2	klang	ADP
+3	rau	NOUN
+4	nang	ADP
+5	phrüng	NOUN
+
+# id = AH098
+# text = pi nan tang-ka müng ram
+# english = Therefore the whole country was confused.
+1	pi	SCONJ
+2	nan	DET
+3	tang-ka	DET
+4	müng	NOUN
+5	ram	ADJ
+
+# id = AH099
+# text = phraü pai nang hit chang
+# english = No umbrella-bearing king was seated.
+1	phraü	PRON
+2	pai	PART
+3	nang	VERB
+4	hit	VERB
+5	chang	VERB
+
+# id = AH100
+# text = kham-to jaü kau lak pin pha
+# english = By his word alone, like a spider's thread, he became God.
+1	kham-to	ADV
+2	jaü	NOUN
+3	kau	NOUN
+4	lak	VERB
+5	pin	VERB
+6	pha	NOUN
+
+# id = AH101
+# text = kan phra phük rang müng
+# english = A mass of white rock upholds the land.
+1	kan	NOUN
+2	phra	NOUN
+3	phük	ADJ
+4	rang	VERB
+5	müng	NOUN
+
+# id = AH102
+# text = lai lüp ti pin te-jau
+# english = There are many islands in the world.
+1	lai	DET
+2	lüp	NOUN
+3	ti	NOUN
+4	pin	VERB
+5	te-jau	VERB
+
+# id = AH103
+# text = kham-to man poi jin pin pha
+# english = Again by his word alone God became a pattern.
+1	kham-to	ADV
+2	man	PRON
+3	poi	CCONJ
+4	jin	VERB
+5	pin	VERB
+6	pha	NOUN
+
+# id = AH104
+# text = ring lup man kham koi ling pin man khrai
+# english = One golden Brahma became a thousand gilded Brahmas.
+1	ring	NUM
+2	lup	NOUN
+3	man	PRON
+4	kham	NOUN
+5	koi	NUM
+6	ling	NUM
+7	pin	VERB
+8	man	PRON
+9	khrai	NOUN
+
+# id = AH105
+# text = pha pin phe nai din
+# english = He became God and now pervades the earth.
+1	pha	NOUN
+2	pin	VERB
+3	phe	VERB
+4	nai	ADV
+5	din	NOUN
+
+# id = AH106
+# text = klüm-klüm ak sheng ngau
+# english = Bright rays of light come out from him.
+1	klüm-klüm	NOUN
+2	ak	VERB
+3	sheng	NOUN
+4	ngau	NOUN
+
+# id = AH107
+# text = khen klang rau nang phrüng
+# english = He remained in the middle of the air like a honeycomb.
+1	khen	VERB
+2	klang	ADP
+3	rau	NOUN
+4	nang	ADP
+5	phrüng	NOUN
+
+# id = AH108
+# text = pin nang jim-müw ran-ko taü pha pai mi di
+# english = Thus it was in the beginning time; the foundation below and the heaven did not exist.
+1	pin	VERB
+2	nang	VERB
+3	jim-müw	NOUN
+4	ran-ko	VERB
+5	taü	ADP
+6	pha	NOUN
+7	pai	PART
+8	mi	PART
+9	di	ADJ
+
+# id = AH109
+# text = pai mi lüp-din müng shüw taü
+# english = No island or level country existed below.
+1	pai	PART
+2	mi	PART
+3	lüp-din	NOUN
+4	müng	NOUN
+5	shüw	ADJ
+6	taü	NOUN
+
+# id = AH110
+# text = phrau baw sheu rang müng tüw ju
+# english = No animal remained to hold up the country.
+1	phrau	PRON
+2	baw	PART
+3	sheu	VERB
+4	rang	VERB
+5	müng	NOUN
+6	tüw	NOUN
+7	ju	VERB
+
+# id = AH111
+# text = kang-to nam-la-la rap ju-koi
+# english = Only the ocean surrounded everything.
+1	kang-to	NOUN
+2	nam-la-la	NOUN
+3	rap	VERB
+4	ju-koi	VERB
+
+# id = AH112
+# text = ba-an khrung nüw pai mi pha
+# english = And the highest part of heaven did not exist above.
+1	ba-an	CCONJ
+2	khrung	NOUN
+3	nüw	ADP
+4	pai	PART
+5	mi	PART
+6	pha	NOUN
+
+# id = AH113
+# text = phrau baw kap-küp pha ngam müng cham koi
+# english = No one took possession of the lovely heaven and the country.
+1	phrau	PRON
+2	baw	PART
+3	kap-küp	VERB
+4	pha	NOUN
+5	ngam	ADJ
+6	müng	NOUN
+7	cham	CCONJ
+8	koi	PART
+
+# id = AH114
+# text = tang-ka khak-khan bai shi plan te-jau
+# english = All was still and verily full of void.
+1	tang-ka	DET
+2	khak-khan	ADJ
+3	bai	VERB
+4	shi	PART
+5	plan	NOUN
+6	te-jau	VERB
+
+# id = AH115
+# text = müw ran tang ban tang khün nang mi ru
+# english = Time was confused; day and night were not known.
+1	müw	NOUN
+2	ran	ADJ
+3	tang	DET
+4	ban	NOUN
+5	tang	DET
+6	khün	NOUN
+7	nang	VERB
+8	mi	PART
+9	ru	VERB
+
+# id = AH116
+# text = phrau baw rung tang lüng shang pha
+# english = Nothing gave light except the one illuminating Pha.
+1	phrau	PRON
+2	baw	PART
+3	rung	VERB
+4	tang	DET
+5	lüng	NUM
+6	shang	NOUN
+7	pha	NOUN
+
+# id = AH117
+# text = lak ju lak koi shang
+# english = He remained, giving extraordinary light.
+1	lak	VERB
+2	ju	VERB
+3	lak	VERB
+4	koi	VERB
+5	shang	NOUN
+
+# id = AH118
+# text = müng ran tang ban tang khün nang mi ru
+# english = The country was confused; day and night were not known.
+1	müng	NOUN
+2	ran	ADJ
+3	tang	DET
+4	ban	NOUN
+5	tang	DET
+6	khün	NOUN
+7	nang	VERB
+8	mi	PART
+9	ru	VERB
+
+# id = AH119
+# text = lum plan tang phun tang lum nang mi dai
+# english = All was void; neither rain nor air could be found.
+1	lum	NOUN
+2	plan	NOUN
+3	tang	DET
+4	phun	NOUN
+5	tang	DET
+6	lum	NOUN
+7	nang	VERB
+8	mi	PART
+9	dai	VERB
+
+# id = AH120
+# text = lum phun dai cham pha khau khau ju chau ing te-jau
+# english = Air, rain and heaven all dwelt in the body of Chau.
+1	lum	NOUN
+2	phun	NOUN
+3	dai	VERB
+4	cham	CCONJ
+5	pha	NOUN
+6	khau	PRON
+7	khau	PRON
+8	ju	VERB
+9	chau	NOUN
+10	ing	NOUN
+11	te-jau	VERB
+
+# id = AH121
+# text = khan to pha-ko ju shau rau
+# english = Only the solitary Pha remained in the air.
+1	khan	ADV
+2	to	ADV
+3	pha-ko	PRON
+4	ju	VERB
+5	shau	ADV
+6	rau	NOUN
+
+# id = AH122
+# text = ju tam klang rau lak-koi kho-koi-jau
+# english = He remained in the middle of the air and shone and glittered.
+1	ju	VERB
+2	tam	ADP
+3	klang	ADP
+4	rau	NOUN
+5	lak-koi	VERB
+6	kho-koi-jau	VERB
+
+# id = AH123
+# text = man-ko nang mi pak khan sheng
+# english = He spoke no word with a mouth.
+1	man-ko	PRON
+2	nang	VERB
+3	mi	PART
+4	pak	NOUN
+5	khan	NOUN
+6	sheng	NOUN
+
+# id = AH124
+# text = baw ru kling chu müw nang ran-koi-jau
+# english = He had no head, took no name, had no hand, and was confused.
+1	baw	PART
+2	ru	VERB
+3	kling	VERB
+4	chu	NOUN
+5	müw	NOUN
+6	nang	VERB
+7	ran-koi-jau	VERB
+
+# id = AH125
+# text = tün-lun pha-ko jau poi tün
+# english = After that Pha took shape.
+1	tün-lun	ADV
+2	pha-ko	PRON
+3	jau	VERB
+4	poi	CCONJ
+5	tün	VERB
+
+# id = AH126
+# text = mün-ta nang mi han ngam müng
+# english = He opened his eyes and did not see the beautiful country.
+1	mün-ta	NOUN
+2	nang	VERB
+3	mi	PART
+4	han	VERB
+5	ngam	ADJ
+6	müng	NOUN
+
+# id = AH127
+# text = tang-ka taü pha nang mi shak mi sheng te-jau
+# english = All lands and heaven were not in their places.
+1	tang-ka	DET
+2	taü	ADP
+3	pha	NOUN
+4	nang	VERB
+5	mi	PART
+6	shak	NOUN
+7	mi	PART
+8	sheng	NOUN
+9	te-jau	VERB
+
+# id = AH128
+# text = khrung pha lüp-müng bai shi-dai
+# english = The highest heaven, the islands and all places were destroyed.
+1	khrung	NOUN
+2	pha	NOUN
+3	lüp-müng	NOUN
+4	bai	VERB
+5	shi-dai	VERB
+
+# id = AH129
+# text = baw mi phri baw mi phri-mi shang shak kun koi-jau
+# english = There were no demigods, no female demigods, no spirits and no crowds of men.
+1	baw	PART
+2	mi	PART
+3	phri	NOUN
+4	baw	PART
+5	mi	PART
+6	phri-mi	NOUN
+7	shang	NOUN
+8	shak	NOUN
+9	kun	NOUN
+10	koi-jau	VERB
+
+# id = AH130
+# text = shang ba kaw-ko lak ju kho baw di
+# english = Shang said: it is not proper that I remain shining alone.
+1	shang	NOUN
+2	ba	VERB
+3	kaw-ko	PRON
+4	lak	VERB
+5	ju	VERB
+6	kho	VERB
+7	baw	PART
+8	di	ADJ
+
+# id = AH131
+# text = phrau baw kau ju pha shak phu cham koi
+# english = There is no one, no male, to remain with me in heaven.
+1	phrau	PRON
+2	baw	PART
+3	kau	PRON
+4	ju	VERB
+5	pha	NOUN
+6	shak	NOUN
+7	phu	NOUN
+8	cham	CCONJ
+9	koi	PART
+
+# id = AH132
+# text = shang poi kaw-ko lak ju choi chaw pha
+# english = If I, the supernatural power, remain like a thief,
+1	shang	SCONJ
+2	poi	CCONJ
+3	kaw-ko	PRON
+4	lak	VERB
+5	ju	VERB
+6	choi	NOUN
+7	chaw	NOUN
+8	pha	NOUN
+
+# id = AH133
+# text = phrau baw lau hung rang ing te-jau
+# english = then no one will speak the fame of my body.
+1	phrau	PRON
+2	baw	PART
+3	lau	VERB
+4	hung	NOUN
+5	rang	VERB
+6	ing	NOUN
+7	te-jau	VERB
+
+# id = AH134
+# text = khan to pha-tüw-chüng-ko shup kum khau-chau-du
+# english = Alone, Pha-tuw-chung thought within himself, drooping his mouth.
+1	khan	ADV
+2	to	ADV
+3	pha-tüw-chüng-ko	PROPN
+4	shup	VERB
+5	kum	NOUN
+6	khau-chau-du	VERB
+
+# id = AH135
+# text = plang shen kham ju tüng koi-jau
+# english = He considered this most important subject within himself.
+1	plang	VERB
+2	shen	ADJ
+3	kham	NOUN
+4	ju	VERB
+5	tüng	NOUN
+6	koi-jau	VERB
+
+# id = AH136
+# text = pha-ko tak ba ko lüp-müng shen khrung dai-jau
+# english = Pha said: I will create the islands, the country and the highest heaven.
+1	pha-ko	PRON
+2	tak	VERB
+3	ba	VERB
+4	ko	VERB
+5	lüp-müng	NOUN
+6	shen	ADJ
+7	khrung	NOUN
+8	dai-jau	VERB
+
+# id = AH137
+# text = chang-tak pha-ko nau-chau khun-thiw-kham aw-ak
+# english = Then Pha took Khun-thiw-kham out of his breast.
+1	chang-tak	ADV
+2	pha-ko	PRON
+3	nau-chau	NOUN
+4	khun-thiw-kham	PROPN
+5	aw-ak	VERB
+
+# id = AH138
+# text = pin nang yim müw ran ko teu pha pai mi din
+# english = Thus at the beginning of time, under the sky there was no earth.
+1	pin	VERB
+2	nang	VERB
+3	yim	NOUN
+4	müw	NOUN
+5	ran	ADJ
+6	ko	VERB
+7	teu	ADP
+8	pha	NOUN
+9	pai	PART
+10	mi	PART
+11	din	NOUN
+
+# id = AH139
+# text = pai mi lüp din müng süa teu
+# english = There was no land or country spread out below.
+1	pai	PART
+2	mi	PART
+3	lüp	NOUN
+4	din	NOUN
+5	müng	NOUN
+6	süa	VERB
+7	teu	ADP
+
+# id = AH140
+# text = süa tak nam pün khan-khan
+# english = When the tiger dipped water, it was spilt quickly.
+1	süa	NOUN
+2	tak	VERB
+3	nam	NOUN
+4	pün	NOUN
+5	khan-khan	ADJ
+
+# id = AH141
+# text = nungtang tin sip niw röp chöp töng tamma
+# english = Wear golden, brilliant rings on all ten toes.
+1	nungtang	VERB
+2	tin	NOUN
+3	sip	NUM
+4	niw	NOUN
+5	röp	NOUN
+6	chöp	NOUN
+7	töng	NOUN
+8	tamma	NOUN
